@@ -1,0 +1,32 @@
+table.dataTable {
+ border: 1px solid #cbd5e1 !important;
+ border-collapse: collapse !important;
+}
+table.dataTable thead th {
+ background: #f1f5f9 !important;
+ font-size: 10px !important;
+ font-weight: 700 !important;
+ text-transform: uppercase !important;
+ padding: 12px 14px !important;
+ border-bottom: 2px solid #94a3b8 !important;
+ border-right: 1px solid #cbd5e1 !important;
+}
+table.dataTable thead th:last-child {
+ border-right: none !important;
+}
+table.dataTable tbody td {
+ padding: 12px 14px !important;
+ border-bottom: 1px solid #e2e8f0 !important;
+ border-right: 1px solid #e2e8f0 !important;
+}
+table.dataTable tbody td:last-child {
+ border-right: none !important;
+}
+table.dataTable tbody tr:hover td {
+ background: #f8fafc !important;
+}
+.dataTables_paginate .paginate_button.current {
+ background: #0284c7 !important;
+ color: #fff !important;
+ border-color: #0284c7 !important;
+}
